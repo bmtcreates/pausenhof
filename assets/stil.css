@@ -1,0 +1,37 @@
+@font-face{font-family:Fredoka;src:url(Fredoka-Variabel.ttf) format("truetype");font-weight:300 700;font-display:swap}
+*{box-sizing:border-box;margin:0}
+:root{--blau:#2457D6;--dunkel:#1B2650;--gelb:#FFCF45;--creme:#FFF4E0;--koralle:#FF9A8B}
+html{background:var(--blau)}
+body{min-height:100vh;font-family:Fredoka,system-ui,sans-serif;color:#fff;background:var(--blau);
+ background-image:radial-gradient(circle,rgba(255,255,255,.13) 2px,transparent 2.5px);background-size:28px 28px;
+ display:flex;justify-content:center;padding:28px 18px 40px}
+main{width:100%;max-width:480px}
+.kopf{text-align:center}
+.figur{width:200px;height:auto;display:block;margin:0 auto -6px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.25))}
+.schild{background:var(--creme);color:var(--dunkel);border-radius:22px;padding:16px 18px 18px;box-shadow:0 10px 0 rgba(0,0,0,.12);position:relative}
+h1{font-size:30px;font-weight:700;letter-spacing:.3px}
+h1 b{color:var(--blau)}
+.unter{font-size:17px;font-weight:500;margin-top:4px;line-height:1.35}
+.liste{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.knopf{display:flex;align-items:center;gap:14px;min-height:72px;padding:12px 20px 12px 14px;border-radius:999px;text-decoration:none;
+ color:var(--dunkel);background:#fff;box-shadow:0 6px 0 rgba(0,0,0,.16);transition:transform .12s ease,box-shadow .12s ease;touch-action:manipulation}
+.knopf:hover{transform:translateY(-2px);box-shadow:0 8px 0 rgba(0,0,0,.16)}
+.knopf:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(0,0,0,.16)}
+.knopf:focus-visible{outline:4px solid var(--gelb);outline-offset:3px}
+.gelb{background:var(--gelb)}.koralle{background:var(--koralle)}
+.sym{flex:none;width:46px;height:46px;border-radius:50%;background:var(--blau);display:grid;place-items:center}
+.sym svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.txt{display:flex;flex-direction:column;line-height:1.2}
+.txt strong{font-size:19px;font-weight:700}
+.txt span{font-size:14.5px;font-weight:500;opacity:.8}
+.recht{display:flex;gap:12px;margin-top:26px}
+.recht a{flex:1;justify-content:center;min-height:56px;padding:8px 14px;background:rgba(255,255,255,.14);color:#fff;box-shadow:none;border:2px solid rgba(255,255,255,.35)}
+.recht .txt strong{font-size:17px;font-weight:600}
+.recht .sym{width:30px;height:30px;background:transparent}
+.fuss{text-align:center;margin-top:26px;font-size:15px;opacity:.9}
+.fuss a{color:#fff}
+.seite{background:var(--creme);color:var(--dunkel);border-radius:22px;padding:24px 22px;line-height:1.5;font-size:16.5px}
+.seite h1{margin-bottom:12px}.seite h2{font-size:19px;margin:18px 0 4px}
+.seite a{color:var(--blau)}
+.zurueck{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;margin-bottom:16px;border-radius:999px;background:var(--gelb);color:var(--dunkel);font-weight:700;text-decoration:none}
+@media (prefers-reduced-motion:reduce){.knopf{transition:none}}
