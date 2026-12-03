@@ -1,0 +1,40 @@
+@font-face{font-family:Fredoka;src:url(Fredoka-Variabel.ttf) format("truetype");font-weight:300 700;font-display:swap}
+*{box-sizing:border-box;margin:0}
+:root{--blau:#1F45C8;--dunkel:#2A2140;--gelb:#FFC93C;--creme:#FFF3E2;--koralle:#F2685A;--mint:#4CC6A0}
+html{background:var(--creme)}
+body{min-height:100vh;font-family:Fredoka,system-ui,sans-serif;color:var(--dunkel);background:var(--creme);
+ background-image:radial-gradient(circle,rgba(242,104,90,.16) 2px,transparent 2.5px),radial-gradient(circle,rgba(31,69,200,.10) 2px,transparent 2.5px);
+ background-size:34px 34px,34px 34px;background-position:0 0,17px 17px;display:flex;justify-content:center;padding:30px 18px 40px}
+main{width:100%;max-width:480px}
+.kopf{text-align:center}
+.logo{width:150px;height:150px;border-radius:50%;display:block;margin:0 auto 14px;border:6px solid var(--blau);
+ box-shadow:0 8px 0 rgba(42,33,64,.12)}
+h1{font-size:38px;font-weight:700;letter-spacing:.2px;line-height:1}
+h1 b{color:var(--blau)}h1 i{font-style:normal;color:var(--koralle)}
+.unter{font-size:17.5px;font-weight:500;margin-top:8px;line-height:1.35}
+.en{font-size:15px;font-weight:500;opacity:.72;margin-top:4px}
+.liste{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.knopf{display:flex;align-items:center;gap:14px;min-height:72px;padding:12px 20px 12px 14px;border-radius:999px;text-decoration:none;
+ color:var(--dunkel);background:#fff;box-shadow:0 6px 0 rgba(42,33,64,.14);border:2px solid rgba(42,33,64,.08);
+ transition:transform .12s ease,box-shadow .12s ease;touch-action:manipulation}
+.knopf:hover{transform:translateY(-2px);box-shadow:0 8px 0 rgba(42,33,64,.14)}
+.knopf:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(42,33,64,.14)}
+.knopf:focus-visible{outline:4px solid var(--blau);outline-offset:3px}
+.gelb{background:var(--gelb)}.koralle{background:var(--koralle);color:#fff}
+.sym{flex:none;width:46px;height:46px;border-radius:50%;background:var(--blau);display:grid;place-items:center}
+.koralle .sym{background:#fff}.koralle .sym svg{stroke:var(--koralle)}
+.sym svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.txt{display:flex;flex-direction:column;line-height:1.2}
+.txt strong{font-size:19px;font-weight:700}
+.txt span{font-size:14.5px;font-weight:500;opacity:.82}
+.recht{display:flex;gap:12px;margin-top:26px}
+.recht a{flex:1;justify-content:center;min-height:56px;padding:8px 14px;background:transparent;box-shadow:none;border:2px solid rgba(42,33,64,.25)}
+.recht .txt strong{font-size:17px;font-weight:600}
+.recht .sym{width:30px;height:30px;background:transparent}.recht .sym svg{stroke:var(--dunkel)}
+.fuss{text-align:center;margin-top:26px;font-size:15px;line-height:1.6}
+.fuss a{color:var(--blau);font-weight:600}
+.seite{background:#fff;color:var(--dunkel);border-radius:22px;padding:24px 22px;line-height:1.5;font-size:16.5px;box-shadow:0 6px 0 rgba(42,33,64,.1)}
+.seite h1{font-size:30px;margin-bottom:12px}.seite h2{font-size:19px;margin:18px 0 4px}
+.seite a{color:var(--blau)}
+.zurueck{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;margin-bottom:16px;border-radius:999px;background:var(--koralle);color:#fff;font-weight:700;text-decoration:none}
+@media (prefers-reduced-motion:reduce){.knopf{transition:none}}
